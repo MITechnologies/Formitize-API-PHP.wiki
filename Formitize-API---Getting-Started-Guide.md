@@ -8,7 +8,7 @@
 
 ### USAGE
 
-Simply include the file 
+After downloading the repository, simply include the file 
 
      require {PATH_TO_API_FOLDER}/Formitize/autoload.inc.php
 
