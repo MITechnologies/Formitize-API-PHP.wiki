@@ -26,7 +26,11 @@ Once you have created the headers, all you have to do is simply create the class
     
 ## Understanding the layout
 
-The layout is very simple, once you have made your form on Formitize, the header files will reflect the layout how it is exactly, so for example if you create 2 subheaders (eg formSubheader_1, formSubheader_2) then you can access them as - also please note **someElement** belogns to formSubheader_1 and **someElement2** belongs to formSubheader_2, these names are automatically generated based on what object names you have made on your form elements.
+The layout is very simple, once you have made your form on Formitize, the header files will reflect the layout how it is exactly, so for example if you create 2 subheaders (eg formSubheader_1, formSubheader_2) then you can access them as 
 
     $form->get_formSubheader1()->someElement->setValue("test");
     $form->get_formSubheader2()->someElement2->setValue("test2");
+
+Also please note **someElement** belongs to **formSubheader_1** and **someElement2** belongs to **formSubheader_2**, so they must be called from their respective subheader. 
+
+These names are automatically generated based on what object names you have made on your form elements.
