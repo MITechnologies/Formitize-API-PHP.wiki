@@ -9,5 +9,7 @@
 ### USAGE
 
 Simply include the file 
-     rrequire {PATH_TO_API_FOLDER}/Formitize/autoload.inc.php
+
+     require {PATH_TO_API_FOLDER}/Formitize/autoload.inc.php
+
 And it will do all the lazy loading for you    
