@@ -14,15 +14,17 @@ Once you have your **formID** simply call the helper function
 
     Formitize\API\Helper\Helper::createFormJobHeader($client, $formID);
 
-This will then create headers in the folder {PATH_TO_API}/class/Job/Header/Form{formID}/
+This will then create headers in the folder {PATH_TO_API}/class/Job/Form/Form{formID}/
 
 ## Using the Headers
 
-Once you have created the headers, all you have to do is simply create the class! For this example my formID will be **111**
+Once you have created the headers, all you have to do is simply create the class! For this example my formID will be **10355** so we previously called `Formitize\API\Helper\Helper::createFormJobHeader($client, 10355);`
 
-    $form = new Formitize\Job\Header\Form111\Form111();
-    $form->get_firstSubHeader()->companyName->setValue("Test Details");
-    $form->get_firstSubHeader()->address->setValue("Some address details");
+     Formitize\API\Helper\Helper::createFormJobHeader($client, 10355);
+     $form = new \Formitize\Job\Form\Form10355\Form();
+     $form->get_subheaderFieldTest()->formDate_1->setValue(date("Y-m-d", strtotime("+1 week"))) //you can chain setValue
+                                    ->formLocation_1->setValue("TestLocation")
+				                    ->formCheckbox_1->setValue("Test Value A", "Test Value B", "Test Value C");
     
 ## Understanding the layout
 
