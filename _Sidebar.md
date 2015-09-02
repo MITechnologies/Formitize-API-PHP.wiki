@@ -1,5 +1,5 @@
 ### Intro
-* [Getting Started Guide](https://github.com/MITechnologies/Formitize-API-PHP/wiki/Formitize-API---Getting-Started-Guide)
+* [Getting Started Guide](https://github.com/MITechnologies/Formitize-API-PHP/wiki/)
 
 
 ### Helper Class
